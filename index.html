@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registration</title>
+    <link rel="stylesheet" href="form.css">
+  </head>
+  <body>
+    <form id="registrationForm" novalidate>
+      <label>Full Name:
+        <input type="text" id="fullName" required>
+      </label>
+      <span class="error" id="fullNameError"></span>
+
+      <label>Email:
+        <input type="email" id="email" required>
+      </label>
+      <span class="error" id="emailError"></span>
+
+      <label>Date of Birth:
+        <input type="date" id="dob" required>
+      </label>
+      <span class="error" id="dobError"></span>
+
+      <label>Country:
+        <select id="country" required>
+          <option value="">Select...</option>
+          <option value="UK">United Kingdom</option>
+          <option value="US">United States</option>
+        </select>
+      </label>
+      <span class="error" id="countryError"></span>
+
+      <label>Postal Code:
+        <input type="text" id="postalCode">
+      </label>
+      <span class="error" id="postalCodeError"></span>
+
+      <label>
+        <input type="checkbox" id="terms" required>
+        I agree to the Terms & Conditions
+      </label>
+      <span class="error" id="termsError"></span>
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
